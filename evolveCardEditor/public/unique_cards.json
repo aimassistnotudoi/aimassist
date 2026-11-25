@@ -1,6 +1,2860 @@
 {
   "cards": [
     {
+      "name": "EP",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/SCS02/scs02-010.png",
+      "clan": "-",
+      "type": "EP",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "「Special Card Selection Vol.2」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "SCS02-010",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "魔眼の狩人・ソーン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-001.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "これをプレイする際、場の元のコスト5のグラブル・フォロワー2体を<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：コストを-5する。<br/>\n【最終上限解放可能】<br/>\nこれが上限解放したとき、2枚引く。自分の手札1枚を捨てる。<br/>\nこれが最終上限解放したとき、これは【疾走】を持つ。",
+      "card_id": "CP05-001",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "調和の舞手・ユエル＆ソシエ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-002.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性・水属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の火属性・カード3枚を公開：相手の場のフォロワー1体を選ぶ。それに3ダメージ。それのリーダーに3ダメージ。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：相手の場のフォロワー1体を選ぶ。それに4ダメージ。この能力はこのターン、自分が他の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力をプレイしていたなら使える。",
+      "card_id": "CP05-002",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "風の理・イーウィヤ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-003.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・風属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『風晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-003",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風の理・イーウィヤ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-004.png"
+        },
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "風の理・イーウィヤ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-004.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・風属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】『風晶のエレメント』1枚をEXエリアに置く。1枚引く。<br/>\n【超進化時】『ヒヒイロカネ』1枚をEXエリアに置く。1枚引く。",
+      "card_id": "CP05-004",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風の理・イーウィヤ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-003.png"
+        },
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
+      "name": "絢爛の紡ぎ手・コルワ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-005.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n自分のエンドフェイズが来たとき、このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、『フィル』1枚をEXエリアに置く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『風晶のエレメント』1枚をEXエリアに置く。<br/>\n―――――――――――――――<br/>\n『フィル』<img alt=\"エルフ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_elf.png\"/>グラブル・風属性・スペル<img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>自分の場のグラブル・フォロワー1体を選ぶ。それは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+2/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-005",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "絢爛の紡ぎ手・コルワ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-006.png"
+        },
+        {
+          "name": "フィル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t02.png"
+        },
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "絢爛の紡ぎ手・コルワ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-006.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・風属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "自分のエンドフェイズが来たとき、このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、『フィル』1枚をEXエリアに置く。<br/>\n【進化時】自分のデッキから元のコスト1の風属性・カード1枚を探し、手札に加える。",
+      "card_id": "CP05-006",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "絢爛の紡ぎ手・コルワ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-005.png"
+        },
+        {
+          "name": "フィル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t02.png"
+        }
+      ]
+    },
+    {
+      "name": "奮励の儁秀・シルヴァ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-007.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト7",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【疾走】<br/>\r\nこれが上限解放したとき、自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーを元のコストの合計が6以下になるように2枚まで選ぶ。それを場に出す。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト2\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost02.png\"/>手札のこれを捨てる：相手の場のフォロワー1体を選ぶ。それに4ダメージ。",
+      "card_id": "CP05-007",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "虹色の弓使い・クピタン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-008.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力0",
+      "life": "体力4",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：相手の場のフォロワー1体を選ぶ。それに1ダメージ。自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーが7枚以上なら、代わりに7ダメージ。それのリーダーに2ダメージ。",
+      "card_id": "CP05-008",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "清新なる銃設計士・ククル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-009.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーが7枚以上なら、『ガンパウダーミキサー・クムユ』1体を場に出す。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：相手のリーダーすべてに2ダメージ。<br/>\r\n―――――――――――――――<br/>\r\n『ガンパウダーミキサー・クムユ』<img alt=\"エルフ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_elf.png\"/>グラブル・土属性・フォロワー<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/><img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>3/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>2【突進】【指定攻撃】<img alt=\"ラストワード\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_lastword.png\"/>相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-009",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "清新なる銃設計士・ククル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-010.png"
+        },
+        {
+          "name": "ガンパウダーミキサー・クムユ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t01.png"
+        }
+      ]
+    },
+    {
+      "name": "清新なる銃設計士・ククル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-010.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・水属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【進化時】相手の場のフォロワー1体を選ぶ。それに2ダメージ。",
+      "card_id": "CP05-010",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "清新なる銃設計士・ククル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-009.png"
+        }
+      ]
+    },
+    {
+      "name": "天禀の射手・メーテラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-011.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "これが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに5ダメージ。<br/>\n自分のエンドフェイズが来たとき、このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、相手のリーダーすべてに5ダメージ。",
+      "card_id": "CP05-011",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "美粧の乙女・クロエ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-012.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の闇属性・カード1枚を捨てる：1枚引く。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：自分の墓場の闇属性・カード1枚を選ぶ。それをデッキの下に置く。",
+      "card_id": "CP05-012",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "緋焔の踊り子・アンスリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-013.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の火属性・カード3枚を公開：『火晶のエレメント』1枚をEXエリアに置く。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-013",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "緋焔の踊り子・アンスリア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-014.png"
+        },
+        {
+          "name": "火晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png"
+        }
+      ]
+    },
+    {
+      "name": "緋焔の踊り子・アンスリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-014.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【進化時】相手の場のフォロワー1体を選ぶ。それに3ダメージ。『火晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-014",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "緋焔の踊り子・アンスリア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-013.png"
+        },
+        {
+          "name": "火晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png"
+        }
+      ]
+    },
+    {
+      "name": "フォレストレンジャー・ウェルダー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-015.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力2",
+      "life": "体力1",
+      "ability": "自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーが4枚以上である限り、これは【突進】と「【攻撃時】『土晶のエレメント』1枚をEXエリアに置く」を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『土晶のエレメント』1枚をEXエリアに置く。自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。",
+      "card_id": "CP05-015",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "愛憎の舞手・コウ＆ヨウ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-016.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト7",
+      "atk": "攻撃力7",
+      "life": "体力6",
+      "ability": "【突進】【指定攻撃】<br/>\n【攻撃時】自分のデッキの上1枚を公開する。公開したカードが元のコスト5のグラブル・フォロワーなら、それを場に出す。公開したカードが元のコスト5のグラブル・フォロワーでないなら、それを手札に加える。",
+      "card_id": "CP05-016",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "カワイイ花マル・マナマル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-017.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "これが上限解放したとき、手札の闇属性・カード1枚を捨てる：1枚引く。<br/>\n自分のエンドフェイズが来たとき、相手の場のフォロワー1体を選ぶ。このターン、自分の手札の闇属性・カードを捨てていたなら、それに2ダメージ。それのリーダーに1ダメージ。",
+      "card_id": "CP05-017",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "箒星",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-018.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・風属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "これをプレイする際、コストを-Xする。Xは「このターン中に自分の場のフォロワーが上限解放や最終上限解放をした回数」である。<br/>\n相手の場のフォロワー1体を選ぶ。それに4ダメージ。『風晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-018",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "天星剣王・シエテ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-019.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・風属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、2枚引く。自分の手札1枚をデッキの下に置く。<br/>\nこれが最終上限解放したとき、自分のデッキから元のコスト2以下のフォロワーをカード名が異なるように2枚まで探し、場に出す。",
+      "card_id": "CP05-019",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "刀神・オクトー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-020.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・土属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト8",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "これをプレイする際、自分のエボルヴデッキの表向きの土属性・エボルヴフォロワー2枚につき、コストを-2する。<br/>\n【最終上限解放可能】<br/>\nこれが上限解放したとき、これは【突進】【指定攻撃】を持つ。<br/>\nこれが最終上限解放したとき、<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：相手の場のフォロワー1体を選ぶ。それを破壊する。それのリーダーに3ダメージ。",
+      "card_id": "CP05-020",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "光の理・ル・オー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-021.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-021",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "光の理・ル・オー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-022.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "光の理・ル・オー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-022.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【進化時】自分の墓場の元のコスト5のグラブル・フォロワー1枚を選ぶ。それを場に出す。<br/>\n【超進化時】これは【オーラ】と「相手の場の【疾走】を持つフォロワーが攻撃したとき、それは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>-5する」を持つ。",
+      "card_id": "CP05-022",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "光の理・ル・オー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-021.png"
+        }
+      ]
+    },
+    {
+      "name": "揺らぎの斬姫・ナルメア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-023.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【必殺】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札のグラブル・カード1枚を捨てる：『風晶のエレメント』1枚か『闇晶のエレメント』1枚をEXエリアに置く。1枚引く。",
+      "card_id": "CP05-023",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "揺らぎの斬姫・ナルメア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-024.png"
+        },
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        },
+        {
+          "name": "闇晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png"
+        }
+      ]
+    },
+    {
+      "name": "揺らぎの斬姫・ナルメア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-024.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・風属性・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【必殺】<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。それに4ダメージ。『ヒヒイロカネ』1枚をEXエリアに置く。",
+      "card_id": "CP05-024",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "揺らぎの斬姫・ナルメア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-023.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
+      "name": "真紅の穿光・ゼタ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-025.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【疾走】【最終上限解放可能】<br/>\nこれが上限解放したとき、これは「【攻撃時】相手の場のフォロワー1体を選ぶ。それに5ダメージ」を持つ。<br/>\nこれが最終上限解放したとき、これは「【攻撃時】相手の場のフォロワーすべてに2ダメージ」を持つ。",
+      "card_id": "CP05-025",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "ドラゴンナイツ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-026.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・火属性・水属性・風属性・土属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "これをプレイする際、コストを+2してよい。<br/>\n下記から2つまでチョイスする。コストを+2したなら、代わりに4つまで。<br/>\n【1】『俊英の双剣士・ランスロット』1体を場に出す。【2】『不撓不屈の騎士・ヴェイン』1体を場に出す。【3】『竜殺しの騎士・ジークフリート』1体を場に出す。【4】『炎帝・パーシヴァル』1体を場に出す。",
+      "card_id": "CP05-026",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "俊英の双剣士・ランスロット",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t03.png"
+        },
+        {
+          "name": "不撓不屈の騎士・ヴェイン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t04.png"
+        },
+        {
+          "name": "竜殺しの騎士・ジークフリート",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t05.png"
+        },
+        {
+          "name": "炎帝・パーシヴァル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t06.png"
+        }
+      ]
+    },
+    {
+      "name": "サムライドリーマー・ミリン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-027.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n自分のエンドフェイズが来たとき、このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-027",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "サムライドリーマー・ミリン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-028.png"
+        }
+      ]
+    },
+    {
+      "name": "サムライドリーマー・ミリン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-028.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・風属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "自分のエンドフェイズが来たとき、このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、相手のリーダーすべてに2ダメージ。<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。それに2ダメージ。これが上限解放していたなら、代わりに4ダメージ。",
+      "card_id": "CP05-028",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "サムライドリーマー・ミリン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-027.png"
+        }
+      ]
+    },
+    {
+      "name": "不滅の群青・ベアトリクス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-029.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト6",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【疾走】<br/>\nこれが上限解放したとき、下記から1つチョイスする。【1】自分のデッキから『真紅の穿光・ゼタ』1枚を探し、場に出す。【2】自分のPPを4回復する。",
+      "card_id": "CP05-029",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "真紅の穿光・ゼタ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-025.png"
+        }
+      ]
+    },
+    {
+      "name": "氷心の覇王・アグロヴァル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-030.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト6",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワーすべてに「自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーの枚数」と同じダメージ。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>手札のこれを捨てる：相手の場のフォロワー1体を選ぶ。それを破壊する。",
+      "card_id": "CP05-030",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "花開く筋肉・フィオリト",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-031.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：これは進化する。この能力は自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーが4枚以上なら使える。<br/>\n【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『土晶のエレメント』1枚をEXエリアに置く。自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。",
+      "card_id": "CP05-031",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "花開く筋肉・フィオリト",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-032.png"
+        },
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "花開く筋肉・フィオリト",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-032.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・土属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力6",
+      "ability": "【指定攻撃】【必殺】【守護】（【必殺】を持つフォロワーと交戦した相手のフォロワーは、ダメージを与え合ったあと破壊される）",
+      "card_id": "CP05-032",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "花開く筋肉・フィオリト",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-031.png"
+        }
+      ]
+    },
+    {
+      "name": "眠れる輝竜・アーサー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-033.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力2",
+      "ability": "このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、これは【突進】【指定攻撃】【必殺】を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『眠れる獅子・モルドレッド』がいないなら、自分のデッキから『眠れる獅子・モルドレッド』1枚を探し、場に出す。",
+      "card_id": "CP05-033",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "眠れる獅子・モルドレッド",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-034.png"
+        }
+      ]
+    },
+    {
+      "name": "眠れる獅子・モルドレッド",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-034.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力1",
+      "ability": "このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、これは【疾走】を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『眠れる輝竜・アーサー』がいないなら、自分のデッキから『眠れる輝竜・アーサー』1枚を探し、場に出す。",
+      "card_id": "CP05-034",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "眠れる輝竜・アーサー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-033.png"
+        }
+      ]
+    },
+    {
+      "name": "燃え滾る闘志・フェザー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-035.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【突進】【守護】（【突進】を持つフォロワーは、場に出たターンから相手のフォロワーを攻撃できる）<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-035",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "信念の蹴撃・ランドル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-036.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力2",
+      "life": "体力1",
+      "ability": "これをプレイする際、コストを-Xする。Xは「このターン中に自分の場のフォロワーが上限解放や最終上限解放をした回数」である。<br/>\n【疾走】<br/>\n自分のエンドフェイズが来たとき、これを手札に戻す。",
+      "card_id": "CP05-036",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "魔弾の射手・エッセル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-037.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・火属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力2",
+      "life": "体力4",
+      "ability": "これを自分の手札から公開したとき、相手の場のフォロワー1体を選ぶ。それに1ダメージ。<br/>\n【最終上限解放可能】<br/>\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに4ダメージ。<br/>\nこれが最終上限解放したとき、自分の場の元のコスト3以下のフォロワー1体を選ぶ。それは【疾走】を持つ。",
+      "card_id": "CP05-037",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "閃耀の双剣・カトル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-038.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・水属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力4",
+      "life": "体力2",
+      "ability": "【最終上限解放可能】<br/>\r\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに4ダメージ。<br/>\r\nこれが最終上限解放したとき、相手のリーダーすべてに4ダメージ。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>手札のこれを捨てる：相手の場のフォロワー1体を選ぶ。それに4ダメージ。1枚引く。",
+      "card_id": "CP05-038",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "水の理・ワムデュス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-039.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・水属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力1",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上3枚を見る。その中から、<img alt=\"クイック\" class=\"icon-rectangle\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_quick.png\"/>を持つスペルや<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー2枚まで公開して手札に加えてよい。残りを墓場に置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：相手の場のフォロワー1体を選ぶ。それに2ダメージ。",
+      "card_id": "CP05-039",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水の理・ワムデュス",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-040.png"
+        }
+      ]
+    },
+    {
+      "name": "水の理・ワムデュス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-040.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・水属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力4",
+      "ability": "自分のエンドフェイズが来たとき、自分のPPを3回復する。<br/>\n【超進化時】これは「これが場にいる限り、自分が<img alt=\"クイック\" class=\"icon-rectangle\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_quick.png\"/>を持つスペルや<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーや<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力をプレイする際、コストを-1する」を持つ。",
+      "card_id": "CP05-040",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水の理・ワムデュス",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-039.png"
+        }
+      ]
+    },
+    {
+      "name": "開闢の錬金術師・カリオストロ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-041.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のPP最大値が7以上なら、『アルス・マグナ』1枚と『ヒヒイロカネ』1枚をEXエリアに置く。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札のグラブル・カード1枚を捨てる：相手の場のフォロワー1体を選ぶ。それに2ダメージ。<br/>\n―――――――――――――――<br/>\n『アルス・マグナ』<img alt=\"ウィッチ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_witch.png\"/>グラブル・土属性・光属性・闇属性・スペル<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>相手の場のフォロワー1体を選ぶ。それとそれのリーダーに2ダメージ。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-041",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "開闢の錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-042.png"
+        },
+        {
+          "name": "アルス・マグナ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t08.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
+      "name": "開闢の錬金術師・カリオストロ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-042.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【進化時】相手の場のフォロワー1体を選ぶ。それに2ダメージ。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札のグラブル・カード1枚を捨てる：相手の場のフォロワー1体を選ぶ。それに2ダメージ。",
+      "card_id": "CP05-042",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "開闢の錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-041.png"
+        }
+      ]
+    },
+    {
+      "name": "空慕う帰還者・カシウス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-043.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>1枚引く。自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーが7枚以上なら、自分のPPを3回復する。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：自分のデッキの上3枚を見る。その中から、<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-043",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "コロッサス・マグナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-044.png",
+      "clan": "グランブルーファンタジー",
+      "type": "アミュレット",
+      "tribe": "グラブル・火属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の火属性・カード3枚を公開：相手の場のフォロワー1体を選ぶ。それに2ダメージ。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札の火属性・カード1枚を公開：相手の場のフォロワー1体を選ぶ。それに1ダメージ。",
+      "card_id": "CP05-044",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "神託の妖童・アルルメイヤ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-045.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『土晶のエレメント』1枚をEXエリアに置く。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。",
+      "card_id": "CP05-045",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "神託の妖童・アルルメイヤ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-046.png"
+        },
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "神託の妖童・アルルメイヤ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-046.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・土属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【進化時】相手の場のフォロワー1体を選ぶ。それに「自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーの枚数」と同じダメージ。『土晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-046",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "神託の妖童・アルルメイヤ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-045.png"
+        },
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "楽隠居の元国王・フォリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-047.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力5",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の墓場の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワーが7枚以上なら、『ハクタク』1体を場に出す。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：このターン、次に自分が<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力をプレイする際、コストを-1する。この能力は1ターンに1回使える。<br/>\r\n―――――――――――――――<br/>\r\n『ハクタク』<img alt=\"ウィッチ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_witch.png\"/>グラブル・水属性・フォロワー<img alt=\"コスト4\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost04.png\"/><img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>4/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>6【突進】【指定攻撃】【守護】<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。この能力は1ターンに1回使える。",
+      "card_id": "CP05-047",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "ハクタク",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t07.png"
+        }
+      ]
+    },
+    {
+      "name": "アルケミック・フレア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-048.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・火属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "これを自分の手札から公開したとき、『火晶のエレメント』1枚をEXエリアに置く。<br/>\n相手の場のフォロワー1体を選ぶ。それに4ダメージ。『火晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-048",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "火晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png"
+        }
+      ]
+    },
+    {
+      "name": "妄想少女A・ルナール",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-049.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト2\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost02.png\"/>：これは進化する。<br/>\nこれが上限解放したとき、自分の墓場のグラブル・フォロワー1枚を選ぶ。それを手札に加える。",
+      "card_id": "CP05-049",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "妄想少女A・ルナール",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-050.png"
+        }
+      ]
+    },
+    {
+      "name": "妄想少女A・ルナール",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-050.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "これが上限解放したとき、自分の墓場のグラブル・フォロワー1枚を選ぶ。それを手札に加える。<br/>\n【進化時】自分の場の他のグラブル・フォロワー1体を選ぶ。自分のデッキから「それと同名のカード」1枚を探し、場に出す。それは「自分のエンドフェイズが来たとき、これは消滅する」を持つ。",
+      "card_id": "CP05-050",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "妄想少女A・ルナール",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-049.png"
+        }
+      ]
+    },
+    {
+      "name": "炎獄の葬送者・エルモート",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-051.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "これが上限解放したとき、相手のリーダーすべてに1ダメージ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の火属性・カード3枚を公開：相手の場のフォロワー1体を選ぶ。それに3ダメージ。",
+      "card_id": "CP05-051",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "報恩の技師・アイザック",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-052.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：自分のデッキの上1枚を見る。それを墓場に置いてよい。",
+      "card_id": "CP05-052",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "アルス･グローリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-053.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "自分のデッキの上4枚を見る。その中から、土属性・カードか光属性・カードか闇属性・カード1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-053",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "怪力乱神・サラーサ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-054.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・土属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー2枚まで表向きにしてよい。<br/>\nこれが最終上限解放したとき、相手のリーダーすべてと相手の場のフォロワーすべてに「自分のエボルヴデッキの表向きの土属性・エボルヴフォロワー」2枚につき1ダメージ。",
+      "card_id": "CP05-054",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "大いなる調停者・ゾーイ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-055.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに5ダメージ。自分のPP最大値を+1する。<br/>\nこれが最終上限解放したとき、<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：自分の場の他の元のコスト5のグラブル・フォロワーすべては<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+2/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-055",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "炎の理・ウィルナス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-056.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・火属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上1枚を見る。その中から、火属性・カード1枚を公開して手札に加えてよい。",
+      "card_id": "CP05-056",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "炎の理・ウィルナス",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-057.png"
+        }
+      ]
+    },
+    {
+      "name": "炎の理・ウィルナス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-057.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・火属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【進化時】手札の火属性・カードX枚を公開：相手の場のフォロワー2体まで選ぶ。それにXダメージを割りふる。<br/>\n【超進化時】手札の火属性・カードX枚を公開：相手の場のフォロワー1体を選ぶ。それとそれのリーダーにXダメージ。",
+      "card_id": "CP05-057",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "炎の理・ウィルナス",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-056.png"
+        }
+      ]
+    },
+    {
+      "name": "どこにでもいるフツーの女の子・メグ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-058.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の闇属性・カード1枚を捨てる：1枚引く。",
+      "card_id": "CP05-058",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-059.png"
+        }
+      ]
+    },
+    {
+      "name": "どこにでもいるフツーの女の子・メグ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-059.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】自分の墓場の「これと同名を除く元のコスト2以下の闇属性・フォロワー」1枚を選ぶ。それを場に出す。",
+      "card_id": "CP05-059",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-058.png"
+        }
+      ]
+    },
+    {
+      "name": "天穿の銃槍騎・ラスティナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-060.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力1",
+      "life": "体力5",
+      "ability": "これが上限解放したとき、相手の場のフォロワー1体を選ぶ。それにXダメージ。Xは「自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーの枚数」である。Xが4以上なら、それのリーダーに2ダメージ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>1枚引く。自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。",
+      "card_id": "CP05-060",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "ティアマト・マグナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-061.png",
+      "clan": "グランブルーファンタジー",
+      "type": "アミュレット",
+      "tribe": "グラブル・風属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『風晶のエレメント』2枚をEXエリアに置く。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>墓場に置く：自分のデッキの上1枚を見る。その中から、風属性・カード1枚を公開して手札に加えてよい。この能力はこのターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら使える。",
+      "card_id": "CP05-061",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "純朴の鋼体・ムゲン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-062.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。",
+      "card_id": "CP05-062",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "純朴の鋼体・ムゲン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-063.png"
+        }
+      ]
+    },
+    {
+      "name": "純朴の鋼体・ムゲン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-063.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力6",
+      "life": "体力6",
+      "ability": "【進化時】相手の場のフォロワー2体まで選ぶ。それを破壊する。『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-063",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "純朴の鋼体・ムゲン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-062.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "護国真龍・スカーサハ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-064.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "これをプレイする際、コストを-Xする。Xは「このターン中に自分の場のフォロワーが上限解放や最終上限解放をした回数」である。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『風晶のエレメント』1枚をEXエリアに置く。1枚引く。",
+      "card_id": "CP05-064",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "メグの親友・まりっぺ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-065.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "自分の闇属性・カードの能力によってこれを自分の手札から捨てたとき、『闇晶のエレメント』1枚をEXエリアに置く。1枚引く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『闇晶のエレメント』1枚をEXエリアに置く。自分の場に『どこにでもいるフツーの女の子・メグ』がいるなら、自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-065",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-058.png"
+        },
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-059.png"
+        },
+        {
+          "name": "闇晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png"
+        }
+      ]
+    },
+    {
+      "name": "灼脚の麗姫・アリーザ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-066.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上1枚を見る。その中から、火属性・カード1枚を公開して手札に加えてよい。",
+      "card_id": "CP05-066",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "灼脚の麗姫・アリーザ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-067.png"
+        }
+      ]
+    },
+    {
+      "name": "灼脚の麗姫・アリーザ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-067.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【攻撃時】『火晶のエレメント』1枚をEXエリアに置く。<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。それをアクトする。",
+      "card_id": "CP05-067",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "灼脚の麗姫・アリーザ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-066.png"
+        },
+        {
+          "name": "火晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png"
+        }
+      ]
+    },
+    {
+      "name": "古今独歩の大拳豪・ガンダゴウザ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-068.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト7",
+      "atk": "攻撃力6",
+      "life": "体力5",
+      "ability": "これを自分の手札から公開したとき、自分の場の火属性・フォロワー1体を選ぶ。それは【突進】【指定攻撃】を持つ。<br/>\n【突進】【指定攻撃】<br/>\n【攻撃時】手札の火属性・カード3枚を公開：相手の場のフォロワー1体を選ぶ。それとそれのリーダーに6ダメージ。",
+      "card_id": "CP05-068",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "灰白の豹・アイル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-069.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力3",
+      "life": "体力2",
+      "ability": "【突進】<br/>\n【攻撃時】1枚引く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーが4枚以上なら、これは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+2して、【指定攻撃】を持つ。",
+      "card_id": "CP05-069",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "オンリー･ワン･ウィッシュ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-070.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・光属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "自分のデッキの上1枚を公開する。光属性・カードを公開したなら、『光晶のエレメント』1枚をEXエリアに置く。自分のPP最大値を+1する。自分のPP最大値が10なら、自分のデッキから『大いなる調停者・ゾーイ』1枚を探し、手札に加える。",
+      "card_id": "CP05-070",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "大いなる調停者・ゾーイ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-055.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "アルバコア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-071.png",
+      "clan": "グランブルーファンタジー",
+      "type": "アミュレット",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のカード1枚を選ぶ。それを破壊する。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>墓場に置く：『闇晶のエレメント』1枚をEXエリアに置く。1枚引く。この能力はこのターン、自分の手札の闇属性・カードを捨てていたなら使える。",
+      "card_id": "CP05-071",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "闇晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png"
+        }
+      ]
+    },
+    {
+      "name": "神狼・シス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-072.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・闇属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト6",
+      "atk": "攻撃力3",
+      "life": "体力2",
+      "ability": "自分のターン中、自分の闇属性・カードの能力によってこれを自分の手札から捨てたとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：これを場に出す。<br/>\n【最終上限解放可能】<br/>\nこれが上限解放したとき、これは【疾走】を持つ。<br/>\nこれが最終上限解放したとき、<img alt=\"コスト2\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost02.png\"/>：自分のデッキから『神狼・シス』1枚を探し、場に出す。",
+      "card_id": "CP05-072",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "繊細の魔奏者・ニオ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-073.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・風属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>-1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>-1する。<br/>\nこれが最終上限解放したとき、相手の場のフォロワー1体を選ぶ。それは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>-2/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>-2する。",
+      "card_id": "CP05-073",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "闇の理・フェディエル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-074.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・闇属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n自分が手札の闇属性・カード1枚を捨てたとき、相手のリーダーすべてと相手の場のフォロワーすべてに1ダメージ。",
+      "card_id": "CP05-074",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "闇の理・フェディエル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-075.png"
+        }
+      ]
+    },
+    {
+      "name": "闇の理・フェディエル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-075.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・闇属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "自分が手札の闇属性・カード1枚を捨てたとき、相手のリーダーすべてと相手の場のフォロワーすべてに1ダメージ。<br/>\n【進化時】手札2枚を捨てる：2枚引く。<br/>\n【超進化時】自分の墓場の「これと同名を除くカード」をカード名が異なるように2枚まで選ぶ。それを手札に加える。自分の手札1枚を捨てる。",
+      "card_id": "CP05-075",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "闇の理・フェディエル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-074.png"
+        }
+      ]
+    },
+    {
+      "name": "幽想の少女・フェリ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-076.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "自分のターン中、自分の闇属性・カードの能力によってこれを自分の手札から捨てたとき、これを場に出す。<br/>\n<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【最終上限解放可能】<br/>\nこれが最終上限解放したとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：自分の場の他の闇属性・フォロワー2体まで選ぶ。それをスタンドする。",
+      "card_id": "CP05-076",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "幽想の少女・フェリ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-077.png"
+        }
+      ]
+    },
+    {
+      "name": "幽想の少女・フェリ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-077.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【最終上限解放可能】<br/>\nこれが最終上限解放したとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：自分の場の他の闇属性・フォロワー2体まで選ぶ。それをスタンドする。<br/>\n【進化時】1枚引く。",
+      "card_id": "CP05-077",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "幽想の少女・フェリ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-076.png"
+        }
+      ]
+    },
+    {
+      "name": "生滅の技巧・ネハン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-078.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上5枚を見る。その中から、「これと同名を除く元のコスト5のグラブル・フォロワー」1枚を場に出してよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-078",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "セレスト・マグナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-079.png",
+      "clan": "グランブルーファンタジー",
+      "type": "アミュレット",
+      "tribe": "グラブル・闇属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "ターンごとに1回、自分が手札の闇属性・カードを捨てたとき、相手の場のフォロワー1体を選ぶ。それに1ダメージ。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札の闇属性・カード1枚を捨てる：自分のデッキの上1枚を見る。それをデッキの下に置いてよい。",
+      "card_id": "CP05-079",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "降魔の操者・ダヌア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-080.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。",
+      "card_id": "CP05-080",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "降魔の操者・ダヌア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-081.png"
+        }
+      ]
+    },
+    {
+      "name": "降魔の操者・ダヌア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-081.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】自分のデッキから元のコスト5のグラブル・フォロワー1枚を探し、手札に加える。",
+      "card_id": "CP05-081",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "降魔の操者・ダヌア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-080.png"
+        }
+      ]
+    },
+    {
+      "name": "冥闇の剛刃・バザラガ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-082.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト7",
+      "atk": "攻撃力4",
+      "life": "体力7",
+      "ability": "自分の闇属性・カードの能力によってこれを自分の手札から捨てたとき、<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：相手の場のフォロワー1体を選ぶ。それに3ダメージ。<br/>\nこれが上限解放したとき、これは「<img alt=\"ラストワード\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_lastword.png\"/>これを場に出す」を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー1体を選ぶ。それを破壊する。",
+      "card_id": "CP05-082",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "コラプション",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-083.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・闇属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "これをプレイする際、追加コストとして手札の闇属性・カード1枚を捨てる。（追加コストを支払わなければプレイできない）<br/>\n場のフォロワーすべてに5ダメージ。相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-083",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "心眼の双葬女・レディ・グレイ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-084.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力0",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【ドレイン】(【ドレイン】を持つフォロワーが攻撃して与えたダメージと同じだけ、自分のリーダーは体力を+する)<br/>\n自分が手札の闇属性・カード1枚を捨てたとき、これは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『闇晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-084",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "心眼の双葬女・レディ・グレイ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-085.png"
+        },
+        {
+          "name": "闇晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png"
+        }
+      ]
+    },
+    {
+      "name": "心眼の双葬女・レディ・グレイ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-085.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力1",
+      "life": "体力3",
+      "ability": "【ドレイン】<br/>\n自分が手札の闇属性・カード1枚を捨てたとき、これは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1する。<br/>\n【進化時】手札の闇属性・カード1枚を捨てる：1枚引く。",
+      "card_id": "CP05-085",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "心眼の双葬女・レディ・グレイ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-084.png"
+        }
+      ]
+    },
+    {
+      "name": "自由を駆ける漢・スカル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-086.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーが4枚以上である限り、これは【疾走】を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。",
+      "card_id": "CP05-086",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "エーヴィヒ・カメラート",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-087.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"クイック\" class=\"icon-rectangle\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_quick.png\"/><br/>\n手札の闇属性・カード1枚を捨てる：『闇晶のエレメント』2枚をEXエリアに置く。1枚引く。",
+      "card_id": "CP05-087",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "闇晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png"
+        }
+      ]
+    },
+    {
+      "name": "ストーン・ブレイク",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-088.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・闇属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"クイック\" class=\"icon-rectangle\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_quick.png\"/><br/>\n下記から1つチョイスする。【1】相手の場のフォロワー1体を選ぶ。それに2ダメージ。【2】手札の闇属性・カード1枚を捨てる：相手の場のフォロワー1体を選ぶ。それに3ダメージ。それのリーダーに1ダメージ。",
+      "card_id": "CP05-088",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "開眼者・ウーノ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-089.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・水属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【守護】【最終上限解放可能】<br/>\r\nこれが上限解放したとき、1枚引く。自分の手札1枚を捨てる。<br/>\r\nこれが最終上限解放したとき、相手の場のフォロワー1体を選ぶ。それに4ダメージ。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1する。",
+      "card_id": "CP05-089",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "魔導の申し子・フュンフ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-090.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、自分の手札の元のコスト5のグラブル・フォロワー1枚を場に出してよい。<br/>\nこれが最終上限解放したとき、<img alt=\"コスト2\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost02.png\"/>：自分のデッキの上5枚を見る。その中から、「これと同名を除く元のコスト5のグラブル・フォロワー」1枚を場に出してよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-090",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "土の理・ガレヲン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-091.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・六竜・土属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のエボルヴデッキの裏向きの土属性・エボルヴフォロワー1枚を表向きにしてよい。自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーが4枚以上なら、1枚引く。",
+      "card_id": "CP05-091",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "土の理・ガレヲン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-092.png"
+        }
+      ]
+    },
+    {
+      "name": "土の理・ガレヲン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-092.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・六竜・土属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【進化時】自分のデッキの上4枚を見る。その中から、グラブル・カード1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。<br/>\n【超進化時】『土晶のエレメント』X枚をEXエリアに置く。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+Xする。Xは「自分のエボルヴデッキの表向きの土属性・エボルヴフォロワーの枚数の半分（端数切り上げ）」である。",
+      "card_id": "CP05-092",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "土の理・ガレヲン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-091.png"
+        },
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "狂恋の華鎧・ヴィーラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-093.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【守護】<br/>\n自分のPP最大値が7以上である限り、これが受けるダメージを-1する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-093",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-094.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "狂恋の華鎧・ヴィーラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-094.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【守護】<br/>\n自分のPP最大値が7以上である限り、これが受けるダメージを-1する。<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。自分のデッキの上3枚を公開する。それに「これによって公開した光属性・カードの枚数」と同じダメージ。公開したカードの中から、1枚を手札に加える。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-094",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-093.png"
+        }
+      ]
+    },
+    {
+      "name": "七宝石の姫・レ・フィーエ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-095.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力3",
+      "life": "体力5",
+      "ability": "【守護】<br/>\n自分のエンドフェイズが来たとき、自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1する。自分の場の元のコスト5のグラブル・フォロワーが3体以上なら、代わりに<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+3する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー1体を選ぶ。それを消滅させる。『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-095",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "シュヴァリエ・マグナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-096.png",
+      "clan": "グランブルーファンタジー",
+      "type": "アミュレット",
+      "tribe": "グラブル・光属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上1枚を公開する。光属性・カードを公開したなら、自分のPP最大値を+1する。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>墓場に置く：『光晶のエレメント』1枚をEXエリアに置く。1枚引く。この能力は自分の場の元のコスト5のグラブル・フォロワーが3体以上なら使える。",
+      "card_id": "CP05-096",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "魔杖の外科医・ティコ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-097.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『光晶のエレメント』1枚をEXエリアに置く。自分の場に元のコスト5のグラブル・フォロワーがいるなら、自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-097",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "魔杖の外科医・ティコ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-098.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "魔杖の外科医・ティコ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-098.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】『光晶のエレメント』1枚をEXエリアに置く。自分の場に元のコスト5のグラブル・フォロワーがいるなら、自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-098",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "魔杖の外科医・ティコ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-097.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "星界の艇人・ノア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-099.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【守護】（これが場に出たときか、自分のエンドフェイズにこれをアクトできる。相手は、アクト状態の【守護】を持つフォロワー以外を攻撃できない）<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>これは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+X/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+Xする。Xは「自分のPP最大値」である。",
+      "card_id": "CP05-099",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "天象の風・ペトラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-100.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力2",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー1体を選ぶ。それは次のそれのプレイヤーのスタートフェイズにスタンドしない。『風晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-100",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "星跡の巡礼者・ソフィア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-101.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\r\n【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>手札のこれを捨てる：2枚引く。",
+      "card_id": "CP05-101",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "星跡の巡礼者・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-102.png"
+        },
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "星跡の巡礼者・ソフィア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-102.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・水属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【守護】（これが場に出たときか、自分のエンドフェイズにこれをアクトできる。相手は、アクト状態の【守護】を持つフォロワー以外を攻撃できない）<br/>\n【進化時】自分のデッキから元のコスト3以下の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー1枚を探し、場に出す。",
+      "card_id": "CP05-102",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "星跡の巡礼者・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-101.png"
+        }
+      ]
+    },
+    {
+      "name": "英雄幻視・トルー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-103.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力3",
+      "ability": "【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。1枚引く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>：『水晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-103",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "アフェクション・オース",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-104.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・光属性",
+      "rarity": "BR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"クイック\" class=\"icon-rectangle\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_quick.png\"/><br/>\n相手の場のフォロワー1体を選ぶ。それに2ダメージ。『光晶のエレメント』1枚をEXエリアに置く。自分の手札の元のコスト5のグラブル・フォロワー1枚を捨ててよい。そうしたなら、自分のデッキから『狂恋の華鎧・ヴィーラ』1枚を探し、手札に加える。",
+      "card_id": "CP05-104",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-093.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        }
+      ]
+    },
+    {
+      "name": "天司長の後継・サンダルフォン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-105.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー2体まで選ぶ。それに2ダメージ。相手のリーダーすべてに2ダメージ。自分のSEPが0なら、これは進化する。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-105",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "天司長の後継・サンダルフォン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-106.png"
+        }
+      ]
+    },
+    {
+      "name": "天司長の後継・サンダルフォン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-106.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【守護】<br/>\n【進化時】相手の場のフォロワー2体まで選ぶ。それに2ダメージ。相手のリーダーすべてに2ダメージ。自分の場の元のコスト5のグラブル・フォロワーが3体以上なら、選んだフォロワーに2ダメージ。相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-106",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "天司長の後継・サンダルフォン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-105.png"
+        }
+      ]
+    },
+    {
+      "name": "グラン＆ジータ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-107.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "LG",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "これが上限解放したとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：相手の場のフォロワー1体を選ぶ。それに4ダメージ。それのリーダーに2ダメージ。『ヒヒイロカネ』1枚をEXエリアに置く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札のグラブル・カード1枚を捨てる：2枚引く。",
+      "card_id": "CP05-107",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
+      "name": "小さき赤き竜・ビィ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-108.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『グラン＆ジータ』がいるなら、これは進化する。",
+      "card_id": "CP05-108",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "グラン＆ジータ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-107.png"
+        },
+        {
+          "name": "小さき赤き竜・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-109.png"
+        }
+      ]
+    },
+    {
+      "name": "小さき赤き竜・ビィ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-109.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・全属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】『ヒヒイロカネ』1枚をEXエリアに置く。",
+      "card_id": "CP05-109",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "小さき赤き竜・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-108.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
+      "name": "蒼の少女・ルリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-110.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "GR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【最終上限解放可能】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上3枚を見る。その中から、グラブル・カード1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-110",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "蒼天の守護騎士・カタリナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-111.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "SR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキから元のコスト1の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー1枚を探し、場に出す。『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：『水晶のエレメント』1枚をEXエリアに置く。1枚引く。",
+      "card_id": "CP05-111",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "六竜の『翠』・イーウィヤ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld01.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD01",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "六竜の『白』・ル・オー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld02.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD02",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "快活の団長・シャルロッテ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld03.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD03",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "六竜の『碧』・ワムデュス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld04.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD04",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "六竜の『朱』・ウィルナス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld05.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD05",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "六竜の『黒』・フェディエル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld06.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD06",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "詭弁を弄する堕天司・ベリアル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld07.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD07",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "六竜の『金』・ガレヲン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld08.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD08",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "水上の巫女・サラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-ld09.png",
+      "clan": "グランブルーファンタジー",
+      "type": "リーダー",
+      "tribe": "-",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "",
+      "card_id": "CP05-LD09",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "誓約の騎士・ヴィーラ＆カタリナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-sp01.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "SP",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【守護】<br/>\n自分のPP最大値が7以上である限り、これが受けるダメージを-1する。<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。自分のデッキの上3枚を公開する。それに「これによって公開した光属性・カードの枚数」と同じダメージ。公開したカードの中から、1枚を手札に加える。残りを好きな順にデッキの下に置く。",
+      "card_id": "CP05-SP01",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-093.png"
+        },
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-094.png"
+        }
+      ]
+    },
+    {
+      "name": "幻想の一時・サンダルフォン＆ルシフェル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-sp02.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "SP",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【守護】<br/>\n【進化時】相手の場のフォロワー2体まで選ぶ。それに2ダメージ。相手のリーダーすべてに2ダメージ。自分の場の元のコスト5のグラブル・フォロワーが3体以上なら、選んだフォロワーに2ダメージ。相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-SP02",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "天司長の後継・サンダルフォン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-105.png"
+        },
+        {
+          "name": "天司長の後継・サンダルフォン",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-106.png"
+        }
+      ]
+    },
+    {
+      "name": "ガンパウダーミキサー・クムユ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t01.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・土属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力2",
+      "ability": "【突進】【指定攻撃】（【指定攻撃】を持つフォロワーは、スタンド状態のフォロワーを攻撃できる）<br/>\n<img alt=\"ラストワード\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_lastword.png\"/>相手のリーダーすべてに2ダメージ。",
+      "card_id": "CP05-T01",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "フィル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t02.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル・トークン",
+      "tribe": "グラブル・風属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト0",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "自分の場のグラブル・フォロワー1体を選ぶ。それは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+2/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-T02",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "俊英の双剣士・ランスロット",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t03.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・水属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【疾走】（【疾走】を持つフォロワーは、場に出たターンから攻撃できる）<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。1枚引く。自分の手札1枚を捨てる。",
+      "card_id": "CP05-T03",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "不撓不屈の騎士・ヴェイン",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t04.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・風属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力2",
+      "life": "体力5",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『風晶のエレメント』1枚をEXエリアに置く。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+3する。",
+      "card_id": "CP05-T04",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "風晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png"
+        }
+      ]
+    },
+    {
+      "name": "竜殺しの騎士・ジークフリート",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t05.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・土属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力4",
+      "ability": "【守護】（これが場に出たときか、自分のエンドフェイズにこれをアクトできる。相手は、アクト状態の【守護】を持つフォロワー以外を攻撃できない）<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のアクト状態のフォロワー1体を選ぶ。それを破壊する。『土晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-T05",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "土晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png"
+        }
+      ]
+    },
+    {
+      "name": "炎帝・パーシヴァル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t06.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・火属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力4",
+      "life": "体力3",
+      "ability": "<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー1体を選ぶ。それに4ダメージ。『火晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "CP05-T06",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "火晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png"
+        }
+      ]
+    },
+    {
+      "name": "ハクタク",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t07.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・トークン",
+      "tribe": "グラブル・水属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト4",
+      "atk": "攻撃力4",
+      "life": "体力6",
+      "ability": "【突進】【指定攻撃】【守護】（【指定攻撃】を持つフォロワーは、スタンド状態のフォロワーを攻撃できる）<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。この能力は1ターンに1回使える。",
+      "card_id": "CP05-T07",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "アルス・マグナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t08.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル・トークン",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "相手の場のフォロワー1体を選ぶ。それとそれのリーダーに2ダメージ。自分のリーダーは<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-T08",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "火晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t09.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・火属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の火属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T09",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "水晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・水属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の水属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T10",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "土晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t11.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・土属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の土属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T11",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "風晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t12.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・風属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の風属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T12",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "光晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・光属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の光属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T13",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "闇晶のエレメント",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t14.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル・闇属性",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場の闇属性・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持ち、上限解放していたなら、代わりに最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T14",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "ヒヒイロカネ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png",
+      "clan": "グランブルーファンタジー",
+      "type": "トレジャー・トークン",
+      "tribe": "グラブル",
+      "rarity": "-",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト-",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト0\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost00.png\"/>：自分の場のグラブル・フォロワー1体を選ぶ。それは上限解放する。それが【最終上限解放可能】を持つなら、さらにそれは最終上限解放する。（EXエリアのこれを、選んだフォロワーの下に置くことで、上限解放や最終上限解放できる。上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1され、最終上限解放したフォロワーは<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+1/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+1される）",
+      "card_id": "CP05-T15",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "十天衆の頭目・シエテ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-u03.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・風属性",
+      "rarity": "UR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、2枚引く。自分の手札1枚をデッキの下に置く。<br/>\nこれが最終上限解放したとき、自分のデッキから元のコスト2以下のフォロワーをカード名が異なるように2枚まで探し、場に出す。",
+      "card_id": "CP05-U03",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "天星剣王・シエテ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-019.png"
+        }
+      ]
+    },
+    {
+      "name": "閃弾の姉弟・エッセル＆カトル",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-u05.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・十天衆・火属性",
+      "rarity": "UR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト3",
+      "atk": "攻撃力2",
+      "life": "体力4",
+      "ability": "これを自分の手札から公開したとき、相手の場のフォロワー1体を選ぶ。それに1ダメージ。<br/>\n【最終上限解放可能】<br/>\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに4ダメージ。<br/>\nこれが最終上限解放したとき、自分の場の元のコスト3以下のフォロワー1体を選ぶ。それは【疾走】を持つ。",
+      "card_id": "CP05-U05",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "魔弾の射手・エッセル",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-037.png"
+        }
+      ]
+    },
+    {
+      "name": "世界の味方・ゾーイ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-u07.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "UR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト5",
+      "atk": "攻撃力5",
+      "life": "体力5",
+      "ability": "【最終上限解放可能】<br/>\nこれが上限解放したとき、相手の場のフォロワー1体を選ぶ。それに5ダメージ。自分のPP最大値を+1する。<br/>\nこれが最終上限解放したとき、<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：自分の場の他の元のコスト5のグラブル・フォロワーすべては<img alt=\"攻撃力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_power.png\"/>+2/<img alt=\"体力\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_hp.png\"/>+2する。",
+      "card_id": "CP05-U07",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "大いなる調停者・ゾーイ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-055.png"
+        }
+      ]
+    },
+    {
+      "name": "十天衆を総べし者・グラン＆ジータ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-u11.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "UR",
+      "product": "コラボパック「グランブルーファンタジー」",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "これが上限解放したとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：相手の場のフォロワー1体を選ぶ。それに4ダメージ。それのリーダーに2ダメージ。『ヒヒイロカネ』1枚をEXエリアに置く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札のグラブル・カード1枚を捨てる：2枚引く。",
+      "card_id": "CP05-U11",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "グラン＆ジータ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-107.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        }
+      ]
+    },
+    {
       "name": "ブリリアントフェアリー",
       "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/BP22/bp22-001.png",
       "clan": "エルフ",
@@ -76779,22 +79633,6 @@
       ]
     },
     {
-      "name": "EP",
-      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/pr-417.png",
-      "clan": "-",
-      "type": "EP",
-      "tribe": "-",
-      "rarity": "-",
-      "product": "PRカード",
-      "cost": "コスト-",
-      "atk": "攻撃力-",
-      "life": "体力-",
-      "ability": "",
-      "illustrator": "乃木Lief",
-      "card_id": "PR-417",
-      "related": []
-    },
-    {
       "name": "〔よくばりサニーバカンス〕アナスタシア",
       "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-435.png",
       "clan": "アイドルマスター シンデレラガールズ",
@@ -77137,6 +79975,467 @@
         {
           "name": "カースメーカー・スージー",
           "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/BP22/bp22-079.png"
+        }
+      ]
+    },
+    {
+      "name": "アルス・グローリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-623.png",
+      "clan": "グランブルーファンタジー",
+      "type": "スペル",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト1",
+      "atk": "攻撃力-",
+      "life": "体力-",
+      "ability": "自分のデッキの上4枚を見る。その中から、土属性・カードか光属性・カードか闇属性・カード1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "PR-623",
+      "illustrator": "",
+      "related": []
+    },
+    {
+      "name": "決意の輝竜・アーサー",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-630.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト2",
+      "atk": "攻撃力1",
+      "life": "体力2",
+      "ability": "このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、これは【突進】【指定攻撃】【必殺】を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『眠れる獅子・モルドレッド』がいないなら、自分のデッキから『眠れる獅子・モルドレッド』1枚を探し、場に出す。",
+      "card_id": "PR-630",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "眠れる輝竜・アーサー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-033.png"
+        },
+        {
+          "name": "眠れる獅子・モルドレッド",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-034.png"
+        },
+        {
+          "name": "迷夢の獅子・モルドレッド",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-631.png"
+        }
+      ]
+    },
+    {
+      "name": "迷夢の獅子・モルドレッド",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-631.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・風属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力1",
+      "ability": "このターン、自分の場のフォロワーが上限解放や最終上限解放を合わせて3回以上していたなら、これは【疾走】を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『眠れる輝竜・アーサー』がいないなら、自分のデッキから『眠れる輝竜・アーサー』1枚を探し、場に出す。",
+      "card_id": "PR-631",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "眠れる輝竜・アーサー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-033.png"
+        },
+        {
+          "name": "眠れる獅子・モルドレッド",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-034.png"
+        },
+        {
+          "name": "決意の輝竜・アーサー",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-630.png"
+        }
+      ]
+    },
+    {
+      "name": "懐旧の送り火・エルモート",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-632.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "これが上限解放したとき、相手のリーダーすべてに1ダメージ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札の火属性・カード3枚を公開：相手の場のフォロワー1体を選ぶ。それに3ダメージ。",
+      "card_id": "PR-632",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "炎獄の葬送者・エルモート",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-051.png"
+        }
+      ]
+    },
+    {
+      "name": "ゼエン教の僧侶・ソフィア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-633.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト4",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\r\n【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>手札のこれを捨てる：2枚引く。",
+      "card_id": "PR-633",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "星跡の巡礼者・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-101.png"
+        },
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        },
+        {
+          "name": "ゼエン教の僧侶・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-634.png"
+        }
+      ]
+    },
+    {
+      "name": "ゼエン教の僧侶・ソフィア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-634.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・水属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【守護】<br/>\n【進化時】自分のデッキから元のコスト3以下の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー1枚を探し、場に出す。",
+      "card_id": "PR-634",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "星跡の巡礼者・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-102.png"
+        },
+        {
+          "name": "ゼエン教の僧侶・ソフィア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-633.png"
+        }
+      ]
+    },
+    {
+      "name": "天才美少女錬金術師・カリオストロ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-635.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のPP最大値が7以上なら、『アルス・マグナ』1枚と『ヒヒイロカネ』1枚をEXエリアに置く。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札のグラブル・カード1枚を捨てる：相手の場のフォロワー1体を選ぶ。それに2ダメージ。",
+      "card_id": "PR-635",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "開闢の錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-041.png"
+        },
+        {
+          "name": "アルス・マグナ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t08.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        },
+        {
+          "name": "天才美少女錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-636.png"
+        }
+      ]
+    },
+    {
+      "name": "天才美少女錬金術師・カリオストロ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-636.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・土属性・光属性・闇属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト-",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "【進化時】相手の場のフォロワー1体を選ぶ。それに2ダメージ。<br/>\n<img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>これを<img alt=\"アクト\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_act.png\"/>手札のグラブル・カード1枚を捨てる：相手の場のフォロワー1体を選ぶ。それに2ダメージ。",
+      "card_id": "PR-636",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "開闢の錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-042.png"
+        },
+        {
+          "name": "天才美少女錬金術師・カリオストロ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-635.png"
+        }
+      ]
+    },
+    {
+      "name": "不屈の鋭刃・バザラガ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-637.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・闇属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト7",
+      "atk": "攻撃力4",
+      "life": "体力7",
+      "ability": "自分の闇属性・カードの能力によってこれを自分の手札から捨てたとき、<img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：相手の場のフォロワー1体を選ぶ。それに3ダメージ。<br/>\nこれが上限解放したとき、これは「<img alt=\"ラストワード\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_lastword.png\"/>これを場に出す」を持つ。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>相手の場のフォロワー1体を選ぶ。それを破壊する。",
+      "card_id": "PR-637",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "冥闇の剛刃・バザラガ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-082.png"
+        }
+      ]
+    },
+    {
+      "name": "威容なる星晶騎士・ヴィーラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-638.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・光属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト3",
+      "atk": "攻撃力3",
+      "life": "体力3",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n【守護】<br/>\n自分のPP最大値が7以上である限り、これが受けるダメージを-1する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>『光晶のエレメント』1枚をEXエリアに置く。",
+      "card_id": "PR-638",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-093.png"
+        },
+        {
+          "name": "光晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t13.png"
+        },
+        {
+          "name": "威容なる星晶騎士・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-639.png"
+        }
+      ]
+    },
+    {
+      "name": "威容なる星晶騎士・ヴィーラ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-639.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・光属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト-",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【守護】<br/>\n自分のPP最大値が7以上である限り、これが受けるダメージを-1する。<br/>\n【進化時】相手の場のフォロワー1体を選ぶ。自分のデッキの上3枚を公開する。それに「これによって公開した光属性・カードの枚数」と同じダメージ。公開したカードの中から、1枚を手札に加える。残りを好きな順にデッキの下に置く。",
+      "card_id": "PR-639",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "狂恋の華鎧・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-094.png"
+        },
+        {
+          "name": "威容なる星晶騎士・ヴィーラ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-638.png"
+        }
+      ]
+    },
+    {
+      "name": "空駆ける庇護者・カタリナ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-640.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・水属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト3",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "【守護】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキから元のコスト1の<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/>能力を持つフォロワー1枚を探し、場に出す。『水晶のエレメント』1枚をEXエリアに置く。<br/>\n<img alt=\"Q\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_q.png\"/><img alt=\"起動\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_stand.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>手札のこれを捨てる：『水晶のエレメント』1枚をEXエリアに置く。1枚引く。",
+      "card_id": "PR-640",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "蒼天の守護騎士・カタリナ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-111.png"
+        },
+        {
+          "name": "水晶のエレメント",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t10.png"
+        }
+      ]
+    },
+    {
+      "name": "愛すべき相棒・ビィ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-641.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "<img alt=\"進化\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_evolve.png\"/><img alt=\"コスト1\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost01.png\"/>：これは進化する。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分の場に『グラン＆ジータ』がいるなら、これは進化する。",
+      "card_id": "PR-641",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "グラン＆ジータ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-107.png"
+        },
+        {
+          "name": "小さき赤き竜・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-108.png"
+        },
+        {
+          "name": "愛すべき相棒・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-642.png"
+        },
+        {
+          "name": "レリックバスター・グラン＆ジータ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-646.png"
+        }
+      ]
+    },
+    {
+      "name": "愛すべき相棒・ビィ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-642.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・全属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】『ヒヒイロカネ』1枚をEXエリアに置く。",
+      "card_id": "PR-642",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "小さき赤き竜・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-109.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
+        },
+        {
+          "name": "愛すべき相棒・ビィ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-641.png"
+        }
+      ]
+    },
+    {
+      "name": "空の命運を握る少女・ルリア",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-643.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト1",
+      "atk": "攻撃力1",
+      "life": "体力1",
+      "ability": "【最終上限解放可能】<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>自分のデッキの上3枚を見る。その中から、グラブル・カード1枚を公開して手札に加えてよい。残りを好きな順にデッキの下に置く。",
+      "card_id": "PR-643",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "蒼の少女・ルリア",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-110.png"
+        }
+      ]
+    },
+    {
+      "name": "真紅と群青・ゼタ＆ベアトリクス",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-644.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・火属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト5",
+      "atk": "攻撃力4",
+      "life": "体力4",
+      "ability": "【疾走】【最終上限解放可能】<br/>\nこれが上限解放したとき、これは「【攻撃時】相手の場のフォロワー1体を選ぶ。それに5ダメージ」を持つ。<br/>\nこれが最終上限解放したとき、これは「【攻撃時】相手の場のフォロワーすべてに2ダメージ」を持つ。",
+      "card_id": "PR-644",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "真紅の穿光・ゼタ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-025.png"
+        }
+      ]
+    },
+    {
+      "name": "休暇の猛者・メグ＆まりっぺ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-645.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー・エボルヴ",
+      "tribe": "グラブル・闇属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト-",
+      "atk": "攻撃力2",
+      "life": "体力2",
+      "ability": "【進化時】自分の墓場の「これと同名を除く元のコスト2以下の闇属性・フォロワー」1枚を選ぶ。それを場に出す。",
+      "card_id": "PR-645",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-058.png"
+        },
+        {
+          "name": "どこにでもいるフツーの女の子・メグ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-059.png"
+        }
+      ]
+    },
+    {
+      "name": "レリックバスター・グラン＆ジータ",
+      "img": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/PR/PR-646.png",
+      "clan": "グランブルーファンタジー",
+      "type": "フォロワー",
+      "tribe": "グラブル・全属性",
+      "rarity": "PR",
+      "product": "PRカード",
+      "cost": "コスト2",
+      "atk": "攻撃力2",
+      "life": "体力3",
+      "ability": "これが上限解放したとき、<img alt=\"コスト3\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_cost03.png\"/>：相手の場のフォロワー1体を選ぶ。それに4ダメージ。それのリーダーに2ダメージ。『ヒヒイロカネ』1枚をEXエリアに置く。<br/>\n<img alt=\"ファンファーレ\" class=\"icon-square\" src=\"https://shadowverse-evolve.com/wordpress/wp-content/images/texticon/icon_fanfare.png\"/>手札のグラブル・カード1枚を捨てる：2枚引く。",
+      "card_id": "PR-646",
+      "illustrator": "",
+      "related": [
+        {
+          "name": "グラン＆ジータ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-107.png"
+        },
+        {
+          "name": "ヒヒイロカネ",
+          "image": "https://shadowverse-evolve.com/wordpress/wp-content/images/cardlist/CP05/cp05-t15.png"
         }
       ]
     }
