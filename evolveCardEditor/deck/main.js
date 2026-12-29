@@ -26,6 +26,7 @@ import {
     changeConditionsRarity,
     setConditionsAbility,
     setCurrentDeck,
+    setCurrentDeckNmae,
 
     // setConditionsCost,
     // setConditionsType,
@@ -154,7 +155,10 @@ async function init() {
                 console.error('Error loading decks from server:', error);
                 alert('デッキのロードに失敗しました。');
             }
-
+        },
+        onSaveDeckName:(name)=>{
+            setCurrentDeck({...getCurrentDeckData(), name:name});
+            renderAll();
         }
     })
 }
