@@ -92,6 +92,8 @@ export function changeConditionsType2(type, op){changeConditionsOfList("type2", 
 export function changeConditionsRarity(rarity, op){changeConditionsOfList("rarity", rarity, op);}
 
 
+
+
 function changeConditionsOfList(key, value, op){
     if(op == "add"){
         if(!filterConditions[key].includes(value)) filterConditions[key].push(value);
