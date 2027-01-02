@@ -1,5 +1,16 @@
 import { supabase } from "./supabase.js";
 
+/**
+ * @typedef {Object} LoginData
+ * @property {string | null} savedUserId
+ * @property {string | null} savedUserName
+ * @property {boolean} isSignedIn
+ */
+
+/**
+ * localStorageのuserIdからログイン状態を検証して返す
+ * @returns {Promise<LoginData>}
+ */
 export async function getLoginData() {
     let savedUserId = localStorage.getItem("userId");
     let savedUserName = null;
@@ -14,13 +25,15 @@ export async function getLoginData() {
         );
 
         if (error) {
-            console.error(error);
+            console.error("Failed to fetch user name:", error);
+            throw error; // localStorageのuserIdは消さずにエラーを投げる
         }
 
         if (data) {
             savedUserName = data;
             isSignedIn = true;
         } else {
+            // サーバーにユーザーが存在しない場合のみ削除
             localStorage.removeItem("userId");
             savedUserId = null;
         }
